@@ -1,1 +1,1 @@
-This will generate a signature error on the webhook
+This will succeed because it has the correct Secret for the webhook
